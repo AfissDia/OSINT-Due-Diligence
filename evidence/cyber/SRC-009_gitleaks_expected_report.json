@@ -1,0 +1,10 @@
+[
+  {
+    "RuleID": "novatech-demo-api-key",
+    "Description": "Synthetic NovaTech API key used only for the F04 lab",
+    "File": "evidence/cyber/f04_public_repo/config.old",
+    "StartLine": 3,
+    "Secret": "NTD-DEMO-REVOKED-REDACTED",
+    "Note": "Expected demonstration result. No real credential."
+  }
+]

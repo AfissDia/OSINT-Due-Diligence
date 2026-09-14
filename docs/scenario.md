@@ -1,38 +1,26 @@
-# Scénario fictif - NovaTech Defense
+# Scénario fictif — NovaTech Defense
 
-## Identité
-NovaTech Defense SAS est une PME fictive basée à Toulouse, créée en 2012 et comptant environ 120 salariés. Elle conçoit des systèmes embarqués, des solutions de communications sécurisées, des modules électroniques et des logiciels de supervision destinés au secteur de la défense.
+NovaTech Defense SAS est une PME fictive basée à Toulouse, fondée en 2012. Elle emploie environ 120 salariés et développe des systèmes embarqués, modules électroniques et communications sécurisées pour des clients du secteur défense et industriel.
 
-## Dirigeants fictifs
-- Claire Varenne - Présidente / cofondatrice
-- Marc Delcourt - CTO
-- Nadia Ferel - CFO
-- Thomas Reynaud - RSSI
+## Direction
+- Claire Varenne — Présidente et cofondatrice
+- Marc Delcourt — Directeur technique / CTO
+- Nadia Ferel — Directrice financière / CFO
+- Thomas Reynaud — Responsable sécurité des systèmes d'information / RSSI
 
-## Actionnariat fictif
+## Actionnariat de départ
 - Claire Varenne : 32 %
 - Marc Delcourt : 15 %
 - Asteria Participations SAS : 28 %
 - HexaGrowth : 17 %
-- Salariés / management : 8 %
+- Management / salariés : 8 %
 
-## Écosystème numérique fictif
-Les domaines utilisent le TLD réservé `.test` pour éviter toute confusion avec une organisation réelle.
+## Surface numérique simulée
+- Domaine principal : `novatech-defense.test`
+- Sous-domaines : `www`, `mail`, `vpn`, `careers`, `support`
+- Ancien sous-domaine historique : `dev.novatech-defense.test`
+- Domaine ressemblant : `novatech-defence.test`
+- Dépôt public fictif : `NovaTechDefense-Labs/telemetry-tools-archive`
 
-- novatech-defense.test
-- www.novatech-defense.test
-- mail.novatech-defense.test
-- vpn.novatech-defense.test
-- careers.novatech-defense.test
-- support.novatech-defense.test
-- dev.novatech-defense.test (ancien environnement)
-
-## Findings prévus dans le scénario
-- F01 : actionnariat indirect peu transparent
-- F02 : ancien contentieux commercial
-- F03 : ancien sous-domaine de développement exposé
-- F04 : ancien secret présent dans un dépôt Git public fictif
-- F05 : adresses professionnelles associées à une fuite simulée
-- F06 : domaine de typosquatting fictif
-- F07 : indices de conformité RGPD insuffisants
-- F08 : signaux faibles réputationnels
+## Principe du scénario
+La cible est fictive mais construite de manière réaliste. Les anomalies sont volontairement distribuées entre gouvernance, juridique, cyber, conformité et réputation afin de produire une due diligence équilibrée.

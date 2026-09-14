@@ -1,0 +1,4 @@
+# Fichier fictif - aucune donnée réelle
+API_URL=https://telemetry.novatech-defense.test/v1
+NOVATECH_DEMO_API_KEY=NTD-DEMO-REVOKED-7F4A91C2B8D6
+ENV=legacy

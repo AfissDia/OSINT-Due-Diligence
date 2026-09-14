@@ -1,0 +1,31 @@
+digraph NovaTech {
+  rankdir=LR;
+  NovaTech [label="NovaTech Defense"];
+  Asteria [label="Asteria Participations
+F01"];
+  Meridian [label="Meridian Holdings
+UBO à clarifier"];
+  Git [label="Dépôt Git
+F04"];
+  Dev [label="Ancien dev
+F03"];
+  Breach [label="Comptes fuite
+F05"];
+  Typo [label="Typosquatting
+F06"];
+  RGPD [label="RGPD/NIS2
+F07"];
+  Reputation [label="Réputation
+F08"];
+  Legal [label="Litige fournisseur
+F02"];
+  NovaTech -> Asteria;
+  Asteria -> Meridian;
+  NovaTech -> Git;
+  NovaTech -> Dev;
+  NovaTech -> Breach;
+  NovaTech -> Typo;
+  NovaTech -> RGPD;
+  NovaTech -> Reputation;
+  NovaTech -> Legal;
+}

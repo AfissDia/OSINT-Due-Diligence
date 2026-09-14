@@ -1,17 +1,17 @@
 # Note OPSEC
 
 ## Objectif
-Limiter les traces inutiles pendant l'enquête et éviter tout contact direct avec la cible fictive.
+Protéger l'identité de l'enquêteur et éviter toute interaction intrusive avec la cible.
 
-## Mesures retenues
-- environnement de travail dédié ;
-- aucun compte personnel utilisé pour l'enquête ;
-- aucune interaction directe avec des employés ;
+## Mesures appliquées
+- séparation du projet dans un dossier dédié ;
+- aucune connexion aux systèmes de la cible ;
 - aucune tentative d'authentification ;
-- aucune exploitation de service ou vulnérabilité ;
-- collecte limitée aux sources ouvertes ;
-- conservation locale des preuves nécessaires ;
-- suppression ou masquage de toute donnée qui ne doit pas être publiée dans le dépôt public.
+- aucune exploitation de vulnérabilité ;
+- aucune ingénierie sociale active ;
+- conservation des preuves dans un dossier structuré ;
+- journalisation des actions dans `timeline.csv` ;
+- utilisation d'outils open source et de corpus fictifs reproductibles.
 
-## Limite importante
-Le projet vise la due diligence OSINT et non le pentest. Une exposition observée est documentée sans chercher à l'exploiter.
+## Limites
+L'enquête OSINT ne permet pas de prouver la conformité interne complète, l'exploitation réelle d'un secret ou la compromission effective d'un compte. Les conclusions restent donc proportionnées au niveau de preuve disponible.

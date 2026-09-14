@@ -1,0 +1,8 @@
+title = "NovaTech F04 demo rules"
+
+[[rules]]
+id = "novatech-demo-api-key"
+description = "Synthetic NovaTech API key used only for the F04 lab"
+regex = '''NOVATECH_DEMO_API_KEY\s*=\s*(NTD-DEMO-[A-Z0-9-]{12,})'''
+secretGroup = 1
+keywords = ["NOVATECH_DEMO_API_KEY"]
