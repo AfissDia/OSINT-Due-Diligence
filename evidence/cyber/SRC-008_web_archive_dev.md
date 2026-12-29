@@ -1,4 +1,4 @@
-# SRC-008 — Archive web simulée de l'ancien environnement de développement
+# SRC-008 - Archive web simulée de l'ancien environnement de développement
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Capture simulée :** 03/03/2024

@@ -8,7 +8,7 @@ L'enquête est passive, légale et reproductible. Elle repose uniquement sur des
 2. Collecter les informations.
 3. Vérifier les sources et les recouper.
 4. Qualifier les observations.
-5. Créer un finding uniquement si l'élément a un impact potentiel.
+5. Documenter un constat uniquement si l’élément présente un impact potentiel.
 6. Évaluer probabilité, impact et niveau de confiance.
 7. Enregistrer la source, la preuve et l'action dans le dépôt.
 8. Alimenter le rapport au fur et à mesure.
@@ -29,8 +29,8 @@ Le score est calculé par : `probabilité × impact`.
 ## Reproductibilité
 Chaque action significative est inscrite dans `investigation/timeline.csv`. Les sources sont listées dans `investigation/sources.csv`. Les risques sont synthétisés dans `investigation/findings.csv`.
 
-## Exemple F04 — détection Gitleaks
-Commande prévue :
+## Exemple F04 - détection Gitleaks
+Commande de reproduction locale (non exécutée dans le cadre de cette révision) :
 
 ```bash
 gitleaks detect --source evidence/cyber/f04_public_repo   --no-git   --config scripts/gitleaks-f04.toml   --report-format json   --report-path evidence/cyber/f04_gitleaks_report.json

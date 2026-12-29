@@ -1,4 +1,4 @@
-# SRC-011 — Comptes professionnels dans une fuite simulée
+# SRC-011 - Comptes professionnels dans une fuite simulée
 
 Date de collecte : 11/09/2026
 Type : corpus fictif

@@ -1,4 +1,4 @@
-# SRC-009 — Détection reproductible d'un secret fictif
+# SRC-009 - Détection reproductible d'un secret fictif
 
 **Nature :** corpus technique simulé. Aucun secret réel.
 

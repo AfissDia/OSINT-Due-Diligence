@@ -1,4 +1,4 @@
-# SRC-005 — Note simulée de clôture du litige
+# SRC-005 - Note simulée de clôture du litige
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Date simulée :** 18/11/2024

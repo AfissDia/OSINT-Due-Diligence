@@ -1,4 +1,4 @@
-# SRC-007 — Inventaire DNS simulé actuel
+# SRC-007 - Inventaire DNS simulé actuel
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Date simulée :** 10/09/2026

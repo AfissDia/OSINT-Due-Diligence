@@ -1,6 +1,6 @@
-# SRC-010 — Note fictive de révocation
+# SRC-010 - Note fictive de révocation
 
-**Nature :** document simulé — cible entièrement fictive.
+**Nature :** document simulé - cible entièrement fictive.
 
 Le jeton `NOVATECH_DEMO_API_KEY` associé à l'ancien connecteur de télémétrie est indiqué comme **révoqué le 14 février 2025**.
 

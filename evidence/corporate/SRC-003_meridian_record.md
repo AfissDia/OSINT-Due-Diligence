@@ -1,4 +1,4 @@
-# SRC-003 — Fiche simulée : Meridian Strategic Holdings S.à r.l.
+# SRC-003 - Fiche simulée : Meridian Strategic Holdings S.à r.l.
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Juridiction simulée :** Luxembourg

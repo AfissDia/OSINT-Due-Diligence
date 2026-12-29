@@ -1,60 +1,50 @@
-# NovaTech Defense — Due Diligence OSINT
+# Enquête OSINT et due diligence d’acquisition
 
-Projet académique de due diligence réputationnelle et cyber sur une **entreprise fictive**.
-
-## Jour actuel du rendu
-Projet finalisé le **14 septembre 2026** après un déroulé en 5 jours.
+Projet académique réalisé sur cinq jours, finalisé le 14 septembre 2026. L’étude porte sur NovaTech Defense SAS, une entreprise fictive du secteur de la défense, dans le cadre d’une acquisition estimée à 42 M€.
 
 ## Objectif
-Évaluer, à partir de sources ouvertes et légales, les risques pouvant influencer une décision d'acquisition : gouvernance, actionnariat, litiges, exposition cyber, conformité apparente et réputation.
 
-## Cible fictive
-- Société : NovaTech Defense SAS
-- Localisation : Toulouse, France
-- Création : 2012
-- Effectif : environ 120 salariés
-- Secteur : défense, systèmes embarqués et communications sécurisées
-- Valorisation de l'opération : 42 M€
+Évaluer les risques liés à la gouvernance, à l’actionnariat, aux contentieux, à l’exposition cyber, à la conformité et à la réputation avant une décision d’acquisition.
 
-## Règles de l'enquête
-- aucune intrusion ;
-- aucune ingénierie sociale active ;
-- collecte passive et légale ;
-- outils open source uniquement ;
-- résultats reproductibles ;
-- données, personnes et documents du scénario fictifs.
+## Méthode
 
-## Structure du dépôt
-- `docs/` : rapport, méthodologie, scénario et note OPSEC
-- `investigation/` : journal d'enquête, sources et findings
-- `evidence/` : preuves fictives classées par thème
-- `maps/` : cartographie de l'écosystème et des risques
-- `scripts/` : éléments techniques reproductibles
+L’analyse repose sur un corpus simulé de 14 sources, leur recoupement, la qualification du niveau de confiance et une cotation des risques (probabilité × impact). Les observations et leurs références sont consignées dans un journal d’enquête. Aucune intrusion ni interaction active avec une cible réelle n’a été réalisée.
 
-## Findings finalisés
-| ID | Sujet | Score | Niveau |
+## Résultats
+
+| ID | Constat | Score | Niveau |
 |---|---|---:|---|
-| F01 | Transparence limitée de l'actionnariat / UBO | 15/25 | Élevé prioritaire |
+| F01 | Transparence limitée de l’actionnariat | 15/25 | Élevé prioritaire |
 | F02 | Ancien contentieux fournisseur | 6/25 | Modéré |
 | F03 | Ancien environnement de développement référencé | 9/25 | Modéré |
-| F04 | Ancien secret exposé dans un dépôt public | 12/25 | Élevé |
-| F05 | Comptes salariés présents dans une fuite simulée | 12/25 | Élevé |
+| F04 | Ancien secret exposé dans un dépôt simulé | 12/25 | Élevé |
+| F05 | Comptes professionnels dans une fuite simulée | 12/25 | Élevé |
 | F06 | Domaine de typosquatting | 12/25 | Élevé |
-| F07 | Conformité RGPD/NIS2 apparente insuffisamment démontrée | 6/25 | Modéré |
+| F07 | Conformité RGPD/NIS2 insuffisamment démontrée | 6/25 | Modéré |
 | F08 | Signaux faibles réputationnels | 4/25 | Faible |
 
-## Recommandation finale
-**GO CONDITIONNEL** : l'acquisition reste envisageable, mais uniquement après clarification de la chaîne de contrôle, audit des secrets, contrôle des comptes exposés, surveillance du typosquatting et revue RGPD/NIS2.
+**Recommandation : GO CONDITIONNEL.** L’acquisition reste envisageable après clarification de la chaîne de contrôle, revue des secrets et comptes exposés, vérification des anciens environnements, surveillance des domaines similaires et revue RGPD/NIS2.
 
-## Déroulé synthétique
-- Jour 1 — cadrage, scénario, méthodologie, OPSEC, structure GitHub et début du rapport.
-- Jour 2 — corporate, actionnariat et juridique : F01, F02, F03.
-- Jour 3 — exposition cyber : F04, F05, F06.
-- Jour 4 — conformité, réputation, scoring et cartographie : F07, F08.
-- Jour 5 — corrélation, recommandations, executive summary et préparation de soutenance.
+## Cartographie de l’écosystème
 
-## Licence
-MIT pour le code et les scripts du dépôt.
+![Cartographie des constats et liens capitalistiques](maps/ecosystem.svg)
 
-## Avertissement
-NovaTech Defense, Asteria Participations, Meridian Strategic Holdings et les personnes mentionnées sont fictives. Le corpus sert uniquement à l'exercice académique.
+## Documentation
+
+| Document | Contenu |
+|---|---|
+| [Rapport d’enquête](docs/report.md) | Analyse détaillée et recommandations |
+| [Scénario](docs/scenario.md) | Périmètre fictif |
+| [Méthodologie](docs/methodology.md) | Collecte, confiance et cotation |
+| [Note OPSEC](docs/opsec.md) | Précautions et limites |
+| [Registre des sources](investigation/sources.csv) | 14 références documentées |
+| [Registre des constats](investigation/findings.csv) | 8 risques et recommandations |
+| [Journal d’enquête](investigation/timeline.csv) | Chronologie des travaux |
+| [Preuves](evidence/) | Corpus simulé classé par thème |
+| [Démonstration Gitleaks](evidence/cyber/SRC-009_gitleaks_note.md) | Procédure locale et résultat attendu |
+
+## Outils et limites
+
+OSINT, Gitleaks (règle de démonstration), Graphviz, Git et CSV. Le résultat Gitleaks fourni est un résultat attendu, pas une preuve d’exécution. Le corpus ne permet pas de confirmer une compromission ni de conclure à une non-conformité interne.
+
+Les entreprises, personnes, domaines et documents du scénario sont fictifs. Licence MIT pour le code et les scripts.

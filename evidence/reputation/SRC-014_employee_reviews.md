@@ -1,4 +1,4 @@
-# SRC-014 — Signaux faibles réputationnels simulés
+# SRC-014 - Signaux faibles réputationnels simulés
 
 Date de collecte : 12/09/2026
 Type : corpus fictif

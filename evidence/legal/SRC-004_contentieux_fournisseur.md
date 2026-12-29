@@ -1,4 +1,4 @@
-# SRC-004 — Résumé simulé de contentieux commercial
+# SRC-004 - Résumé simulé de contentieux commercial
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Parties fictives :** NovaTech Defense SAS / AeroLink Components SAS  

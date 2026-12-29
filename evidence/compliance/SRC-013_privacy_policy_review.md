@@ -1,4 +1,4 @@
-# SRC-013 — Revue de conformité apparente
+# SRC-013 - Revue de conformité apparente
 
 Date de collecte : 12/09/2026
 Type : corpus fictif

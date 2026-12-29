@@ -1,4 +1,4 @@
-# SRC-006 — Historique simulé de certificats
+# SRC-006 - Historique simulé de certificats
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Date simulée de l'observation :** 14/02/2024

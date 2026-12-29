@@ -1,4 +1,4 @@
-# SRC-001 — Extrait corporate simulé : NovaTech Defense SAS
+# SRC-001 - Extrait corporate simulé : NovaTech Defense SAS
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Date du document simulé :** 30/06/2026

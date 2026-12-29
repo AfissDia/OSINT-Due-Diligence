@@ -1,4 +1,4 @@
-# SRC-012 — Domaine similaire simulé
+# SRC-012 - Domaine similaire simulé
 
 Date de collecte : 11/09/2026
 Type : corpus fictif

@@ -1,4 +1,4 @@
-# SRC-002 — Extrait corporate simulé : Asteria Participations SAS
+# SRC-002 - Extrait corporate simulé : Asteria Participations SAS
 
 **Nature :** preuve fictive créée pour le corpus académique.  
 **Date du document simulé :** 15/07/2026

@@ -1,12 +1,12 @@
-# Scénario fictif — NovaTech Defense
+# Scénario fictif - NovaTech Defense
 
 NovaTech Defense SAS est une PME fictive basée à Toulouse, fondée en 2012. Elle emploie environ 120 salariés et développe des systèmes embarqués, modules électroniques et communications sécurisées pour des clients du secteur défense et industriel.
 
 ## Direction
-- Claire Varenne — Présidente et cofondatrice
-- Marc Delcourt — Directeur technique / CTO
-- Nadia Ferel — Directrice financière / CFO
-- Thomas Reynaud — Responsable sécurité des systèmes d'information / RSSI
+- Claire Varenne - Présidente et cofondatrice
+- Marc Delcourt - Directeur technique / CTO
+- Nadia Ferel - Directrice financière / CFO
+- Thomas Reynaud - Responsable sécurité des systèmes d'information / RSSI
 
 ## Actionnariat de départ
 - Claire Varenne : 32 %
